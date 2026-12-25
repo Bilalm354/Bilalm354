@@ -10,7 +10,7 @@ Outside work I build small products that solve real problems and ship them live.
 
 | Project | What it does | Stack |
 |---|---|---|
-| [**Bin Day**](https://github.com/Bilalm354/bin-scraper) · [live](https://www.binday.org) | Texts UK households the night before bin day. Live with real users across 11 councils, with daily schedule syncs, accuracy watchdogs and AI issue triage. | Next.js, Supabase, Python, GitHub Actions |
+| [**Bin Day**](https://github.com/Bilalm354/bin-scraper) · [live](https://www.binday.org) | Texts UK households the night before bin day. Live with real users across 13 councils, with daily schedule syncs, accuracy watchdogs and AI issue triage. | Next.js, Supabase, Python, GitHub Actions |
 | [**Kart Racer 3**](https://github.com/Bilalm354/kart-racer-3) · [play](https://kart-racer-3.vercel.app) | A 3D arcade kart racer for phones and desktop that loads in under two seconds. Deterministic simulation, AI rivals, ghost time trials and a global leaderboard. | three.js, TypeScript, Vite, Neon |
 | [**PostGameClarity**](https://github.com/Bilalm354/post-game-clarity) · [live](https://post-game-clarity-alpha.vercel.app) | Garmin analytics for amateur footballers: sprints, heart-rate zones, pitch heat maps and training load, stored on your own device. | Next.js, IndexedDB, Recharts |
 | [**TwoWay**](https://github.com/Bilalm354/long-distance-trip-planner) · [live](https://long-distance-trip-planner.vercel.app) | Plans meetup trips for people who live in different countries, ranking cities by combined flight and hotel cost with live fares. | Next.js, SerpApi, Vercel |
